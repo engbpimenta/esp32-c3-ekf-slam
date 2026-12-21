@@ -1,7 +1,15 @@
 # EKF-SLAM 2D Educacional no ESP32-C3
 
-**Demonstração de Simultaneous Localization and Mapping (SLAM)**  
-Versão leve e didática de **Extended Kalman Filter SLAM** (feature-based) para sistemas embarcados.
+**Ferramenta didática para ensino de Simultaneous Localization and Mapping (SLAM)**  
+Versão leve e acessível de **Extended Kalman Filter SLAM** (feature-based) projetada para cursos técnicos, graduação e workshops de robótica probabilística.
+
+## Impacto Educacional
+
+Este projeto foi criado para:
+- Tornar conceitos avançados de SLAM e filtros probabilísticos **tangíveis** em hardware de baixo custo
+- Permitir que estudantes visualizem em tempo real a diferença entre medições ruidosas e a estimativa do filtro
+- Servir como base para aulas práticas de localização, mapeamento e fusão de sensores
+- Reduzir a barreira de entrada para experimentação em robótica probabilística
 
 ## Autor
 
@@ -21,10 +29,9 @@ Belo Horizonte, MG — Brasil
 - Movimento simulado (velocidade linear + angular)
 - Observações de range + bearing com ruído
 - Saída serial em **CSV** para plotagem e análise
-- Ideal para ensino de robótica probabilística e prototipagem em ESP32
+- Ideal para ensino e prototipagem em ESP32
 
-> **Nota:** Esta é uma implementação educacional simplificada (ganhos fixos, covariância parcial).  
-> Serve como base para você evoluir para Jacobianos completos, sensores reais (ultrassom, LiDAR 2D, câmera) ou Particle Filter SLAM.
+> **Nota:** Implementação educacional simplificada (ganhos fixos). Serve como ponto de partida para Jacobianos completos, sensores reais ou Particle Filter.
 
 ## Como usar
 
@@ -35,20 +42,8 @@ pio run -t upload
 pio device monitor
 ```
 
-### Saída CSV
-
-```
-# tempo,true_x,true_y,est_x,est_y,est_theta,num_landmarks
-1.20,0.312,0.048,0.298,0.051,0.241,3
-```
-
-## Próximos passos sugeridos
-
-- Substituir a simulação por odometria real + sensor ultrassônico ou ToF
-- Implementar os Jacobianos completos do EKF
-- Adicionar mapa de ocupação (occupancy grid)
-- Integrar com LoRaWAN para SLAM colaborativo
+Veja o [ROADMAP.md](ROADMAP.md) e o [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-*Desenvolvido para ensino e pesquisa em robótica probabilística e sistemas embarcados de baixo custo.*
+*Desenvolvido para democratizar o ensino de robótica probabilística em plataformas acessíveis.*
